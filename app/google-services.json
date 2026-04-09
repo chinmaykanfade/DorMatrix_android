@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223955596398",
+    "project_id": "dormatrix-372b4",
+    "storage_bucket": "dormatrix-372b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223955596398:android:72536d819e1fdd814da27f",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCX__nHXE-X95U18ji27Dm3qhw4nTyIF3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

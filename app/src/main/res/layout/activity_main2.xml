@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FF">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:text="Admin Dashboard"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:text="Manage your hostel efficiently"
+            android:textSize="14sp"
+            android:textColor="#5C6BC0"
+            android:layout_marginBottom="25dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Manage Rooms -->
+        <Button
+            android:id="@+id/btnRooms"
+            android:text="🏠 Manage Rooms"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#3F51B5"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="15dp"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Manage Tenants -->
+        <Button
+            android:id="@+id/btnTenants"
+            android:text="👥 Manage Tenants"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#3949AB"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="15dp"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Complaints -->
+        <Button
+            android:id="@+id/btnComplaints"
+            android:text="🧾 View Complaints"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#303F9F"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="15dp"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Food Menu -->
+        <Button
+            android:id="@+id/btnMenu"
+            android:text="🍽 Manage Food Menu"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="#283593"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="25dp"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:text="Logout"
+            android:textAllCaps="false"
+            android:textSize="14sp"
+            android:backgroundTint="#E53935"
+            android:textColor="#FFFFFF"
+            android:padding="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>
